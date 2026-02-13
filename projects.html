@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Layihələr - Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<style>/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(135deg, #4b0082, #8a2be2); /* purple gradient */
+  color: #ede9ff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+
+
+/* Navbar */
+.navbar {
+  background-color: #3b0066;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.logo {
+  font-size: 1.8rem;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #aa88ff;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.navbar a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: 0.3s ease;
+  font-size: 1rem;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: #aa88ff;
+  transform: scale(1.1);
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+main {
+  flex-grow: 1;
+  padding: 3rem 0;
+}
+
+.projects-section h2 {
+  font-size: 2.8rem;
+  text-align: center;
+  margin-bottom: 2.5rem;
+  color: #e6dbff;
+  text-shadow: 1px 1px 6px #9b59b6;
+  letter-spacing: 1.5px;
+}
+
+.project-cards {
+  display: flex;
+  justify-content: center;
+  gap: 2.2rem;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background: rgba(138, 43, 226, 0.15);
+  border-radius: 16px;
+  padding: 2rem;
+  width: 280px;
+  box-shadow: 0 8px 20px rgba(75, 0, 130, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: #e6dbff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(155, 89, 182, 0.6);
+  background: rgba(155, 89, 182, 0.25);
+}
+
+.project-card h3 {
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-shadow: 1px 1px 4px #5a1d87;
+}
+
+.project-card p {
+  flex-grow: 1;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin-bottom: 1.8rem;
+  color: #dcd6f7;
+  text-shadow: 0 1px 3px #4b0082;
+}
+
+.btn {
+  text-align: center;
+  background-color: #7e57c2;
+  color: #ede9ff;
+  padding: 0.6rem 1.6rem;
+  font-weight: 600;
+  border-radius: 30px;
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: 0 6px 12px rgba(126, 87, 194, 0.6);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+}
+
+.btn:hover {
+  background-color: #9b59b6;
+  box-shadow: 0 10px 25px rgba(155, 89, 182, 0.7);
+}
+
+/* Footer */
+footer {
+  background: #4b0082;
+  padding: 1.4rem 0;
+  text-align: center;
+  color: #dcd6f7;
+  font-weight: 600;
+  letter-spacing: 1.3px;
+  box-shadow: 0 -3px 12px rgba(138, 43, 226, 0.7);
+  user-select: none;
+  font-size: 0.95rem;
+  margin-top: auto;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .project-cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.8rem;
+  }
+}
+</style>
+
+</head>
+<body>
+ 
+  <header class="navbar">
+    <div class="logo"><span>MH</span> Məmmədov Hüseyn </div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><i class="fa-solid fa-moon"></i></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="projects-section container">
+      <h2>Layihələrim</h2>
+      <div class="project-cards">
+        <article class="project-card">
+          <h3>Restoran POS Sistemi</h3>
+          <p>Masa idarəsi, menyu seçimi, çap və idarəetmə funksiyaları ilə müasir restoran POS sistemi.</p>
+          <a href="#" class="btn">Ətraflı</a>
+        </article>
+        <article class="project-card">
+          <h3>Korporativ Vebsayt</h3>
+          <p>Animasiya və interaktiv dizayn ilə müasir şirkət üçün peşəkar sayt.</p>
+          <a href="#" class="btn">Ətraflı</a>
+        </article>
+        <article class="project-card">
+          <h3>Portfolio Saytı</h3>
+          <p>Öz bacarıqlarımı və layihələrimi əks etdirən futuristik dizaynlı sayt.</p>
+          <a href="#" class="btn">Ətraflı</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 MyPortfolio. Bütün hüquqlar qorunur.</p>
+  </footer>
+</body>
+</html>

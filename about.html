@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Haqqımda - Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Orbitron', sans-serif;
+      background: linear-gradient(135deg, #1a0033, #3b0066, #1a0033);
+      color: #f2f2f2;
+    }
+
+
+/* Navbar */
+.navbar {
+  background-color: #3b0066;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.logo {
+  font-size: 1.8rem;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #aa88ff;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.navbar a {
+  color: #ffffff;
+  text-decoration: none;
+  transition: 0.3s ease;
+  font-size: 1rem;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: #aa88ff;
+  transform: scale(1.1);
+}
+    .about-section {
+      max-width: 1000px;
+      margin: 80px auto;
+      background-color: rgba(255, 255, 255, 0.05);
+      border-radius: 20px;
+      padding: 40px;
+      backdrop-filter: blur(8px);
+      box-shadow: 0 0 20px rgba(165, 77, 255, 0.4);
+    }
+
+    .about-section h2 {
+      font-size: 2.5rem;
+      color: #d9b3ff;
+      margin-bottom: 20px;
+      border-bottom: 2px solid #a64dff;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .about-section p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      margin-bottom: 20px;
+      color: #e0d6f5;
+    }
+
+    .info-boxes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .info-box {
+      flex: 1;
+      min-width: 250px;
+      background-color: rgba(255, 255, 255, 0.06);
+      border-left: 4px solid #a64dff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(165, 77, 255, 0.2);
+    }
+
+    .info-box h3 {
+      color: #cc99ff;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    .info-box p {
+      color: #f2f2f2;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: rgba(26, 0, 51, 0.8);
+      color: #aaa;
+      font-size: 0.9rem;
+      border-top: 1px solid #5500cc;
+      margin-top: 100px;
+    }
+  </style>
+</head>
+<body>
+
+
+  <header class="navbar">
+    <div class="logo"><span>MH</span> Məmmədov Hüseyn </div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><i class="fa-solid fa-moon"></i></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="about-section container">
+      <h2>Haqqımda</h2>
+      <p>Salam! Mən Hüseyn — yaradıcılıqla texnologiyanı birləşdirən bir frontend developer. Veb inkişaf dünyasında futuristik və interaktiv təcrübələr yaratmağa hədəflənmişəm.</p>
+      <p>HTML, CSS, JavaScript və React texnologiyaları ilə işləməklə yanaşı, istifadəçi təcrübəsini ön planda tuturam. Mənim üçün hər layihə, istifadəçini heyrətləndirəcək vizual səyahətə çevrilməlidir.</p>
+      <p>Texnologiyaya olan marağım məni daim yeniliklərə aparır. Yeni trend texnologiyaları izləyir və layihələrimdə tətbiq etməyə çalışıram.</p>
+
+      <div class="info-boxes">
+        <div class="info-box">
+          <h3><i class="fa-solid fa-code"></i> Əsas İxtisas</h3>
+          <p>Frontend Development — React.js, SCSS, Responsive Design və daha çox.</p>
+        </div>
+        <div class="info-box">
+          <h3><i class="fa-solid fa-lightbulb"></i> Vizyon</h3>
+          <p>Sadəcə sayt yaratmaq yox, həm də istifadəçidə təəssürat oyadan təcrübə qurmaq.</p>
+        </div>
+        <div class="info-box">
+          <h3><i class="fa-solid fa-gamepad"></i> Hobbilər</h3>
+          <p>Retro oyunlar, 3D dizayn, texnoloji yenilikləri sınaqdan keçirmək və açıq mənbəli layihələr.</p>
+        </div>
+        <div class="info-box">
+          <h3><i class="fa-solid fa-rocket"></i> Hədəflər</h3>
+          <p>UX/UI sahəsində dərinləşmək və innovativ veb tətbiqlər inkişaf etdirmək.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Məmmədov Hüseyn. Bütün hüquqlar qorunur.</p>
+  </footer>
+</body>
+</html>
